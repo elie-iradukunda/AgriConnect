@@ -1,0 +1,5 @@
+[
+  { "name": "Farmer John", "email": "john@example.com", "password_hash": "hashedpassword1", "role": "farmer", "wallet": 100 },
+  { "name": "Buyer Alice", "email": "alice@example.com", "password_hash": "hashedpassword2", "role": "buyer", "wallet": 150 },
+  { "name": "Coop Green", "email": "coop@example.com", "password_hash": "hashedpassword3", "role": "coop", "wallet": 500 }
+]

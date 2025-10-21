@@ -1,0 +1,14 @@
+{
+  "table": "users",
+  "columns": [
+    { "name": "id", "type": "uuid", "primaryKey": true, "default": "uuid_generate_v4()" },
+    { "name": "name", "type": "text", "notNull": true },
+    { "name": "email", "type": "text", "unique": true, "notNull": true },
+    { "name": "password_hash", "type": "text", "notNull": true },
+    { "name": "role", "type": "text", "notNull": true, "check": "role IN ('farmer','buyer','coop','admin')" },
+    { "name": "wallet", "type": "numeric", "default": 0 },
+    { "name": "cooperative_id", "type": "uuid", "references": "cooperatives(id)" },
+    { "name": "location", "type": "geography(point,4326)" },
+    { "name": "created_at", "type": "timestamp", "default": "now()" }
+  ]
+}

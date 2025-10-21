@@ -1,0 +1,10 @@
+{
+  "table": "transactions",
+  "columns": [
+    { "name": "id", "type": "uuid", "primaryKey": true, "default": "uuid_generate_v4()" },
+    { "name": "offer_id", "type": "uuid", "notNull": true, "references": "offers(id)" },
+    { "name": "amount", "type": "numeric", "notNull": true },
+    { "name": "status", "type": "text", "default": "pending", "check": "status IN ('pending','completed','cancelled')" },
+    { "name": "created_at", "type": "timestamp", "default": "now()" }
+  ]
+}

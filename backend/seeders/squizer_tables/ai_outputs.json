@@ -1,0 +1,11 @@
+{
+  "table": "ai_outputs",
+  "columns": [
+    { "name": "id", "type": "uuid", "primaryKey": true, "default": "uuid_generate_v4()" },
+    { "name": "user_id", "type": "uuid", "references": "users(id)" },
+    { "name": "listing_id", "type": "uuid", "references": "listings(id)" },
+    { "name": "output_type", "type": "text", "check": "output_type IN ('price_prediction','negotiation','enrichment','image_diagnosis')" },
+    { "name": "output", "type": "jsonb" },
+    { "name": "created_at", "type": "timestamp", "default": "now()" }
+  ]
+}

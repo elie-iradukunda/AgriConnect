@@ -1,0 +1,4 @@
+[
+  { "user_id": "uuid1", "product_name": "Maize", "quantity": 100, "unit": "kg", "price": 200, "status": "active" },
+  { "user_id": "uuid3", "product_name": "Beans", "quantity": 500, "unit": "kg", "price": 400, "status": "active" }
+]

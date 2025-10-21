@@ -1,0 +1,9 @@
+{
+  "table": "chats",
+  "columns": [
+    { "name": "id", "type": "uuid", "primaryKey": true, "default": "uuid_generate_v4()" },
+    { "name": "listing_id", "type": "uuid", "references": "listings(id)" },
+    { "name": "participant_ids", "type": "uuid[]", "notNull": true },
+    { "name": "created_at", "type": "timestamp", "default": "now()" }
+  ]
+}

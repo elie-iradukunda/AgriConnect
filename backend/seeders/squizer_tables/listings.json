@@ -1,0 +1,14 @@
+{
+  "table": "listings",
+  "columns": [
+    { "name": "id", "type": "uuid", "primaryKey": true, "default": "uuid_generate_v4()" },
+    { "name": "user_id", "type": "uuid", "notNull": true, "references": "users(id)" },
+    { "name": "product_name", "type": "text", "notNull": true },
+    { "name": "quantity", "type": "numeric", "notNull": true },
+    { "name": "unit", "type": "text", "notNull": true },
+    { "name": "price", "type": "numeric", "notNull": true },
+    { "name": "status", "type": "text", "default": "active", "check": "status IN ('active','sold','cancelled')" },
+    { "name": "image_url", "type": "text" },
+    { "name": "created_at", "type": "timestamp", "default": "now()" }
+  ]
+}
